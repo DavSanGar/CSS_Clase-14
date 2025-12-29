@@ -1,0 +1,122 @@
+div.caja1r {
+  width: 250px;
+  height: 200px;
+  border-style: solid;
+  border-width: 5px;
+  border-color: red;
+  background-color: #b5aaa8;
+  padding: 10px;
+  margin: 25px;
+  text-shadow: 2px 2px 4px yellow;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+div.caja2r {
+  width: 300px;
+  height: 200px;
+  border-style: solid;
+  border-width: 7px;
+  border-color: green;
+  background-color: grey;
+  padding: 5px;
+  margin: none;
+  text-shadow: 2px 2px 3px black;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+div.contenedor {
+  width: 800px;
+  height: 300px;
+  border-style: solid;
+  border-width: 5px;
+  border-color: red;
+}
+
+div.caja1r_segundo {
+  width: 50%;
+  border-style: solid;
+  border-width: 3px;
+  border-color: green;
+  text-shadow: 1px 1px 3px orange;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+div.caja2r_segundo {
+  width: 50%;
+  border-style: solid;
+  border-width: 3px;
+  border-color: blue;
+  text-shadow: 1px 1px 3px orange;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 10px;
+  margin-left: 50px;
+}
+
+div.caja3r_segundo {
+  width: 50%;
+  border-style: solid;
+  border-width: 3px;
+  border-color: orange;
+  text-shadow: 1px 1px 3px orange;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 10px;
+  margin-left: 100px;
+}
+
+div.caja1r_tercero {
+  border-style: solid;
+  border-width: 3px;
+  border-color: red;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 1px 1px 3px orange;
+  margin: 20px;
+}
+
+div.caja2r_tercero {
+  border-style: solid;
+  border-width: 3px;
+  border-color: blue;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 1px 1px 3px orange;
+  padding: 25px;
+  margin: 20px;
+}
+
+div.caja3r_tercero {
+  border-style: solid;
+  border-width: 3px;
+  border-color: green;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 1px 1px 3px orange;
+  padding: 50px;
+  margin: 20px;
+}
+
+div.caja1r_cuarto {
+  border: 3px dotted green;
+  border-left: 3px dashed blue;
+  border-right: 3px dashed yellow;
+  border-bottom: 3px dashed pink;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 1px 1px 3px orange;
+  padding: 25px;
+  margin: 20px;
+}
+
+div.caja2r_cuarto {
+  border: 5px groove #2dd6d6;
+  border-left: 5px groove black;
+  border-right: 5px groove black;
+  border-bottom: 5px groove pink;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 1px 1px 3px orange;
+  padding: 25px;
+  margin: 20px;
+}
+
+div.caja3r_cuarto {
+  border: 2px solid black;
+  padding: 10px;
+}
